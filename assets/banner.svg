@@ -1,0 +1,82 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Unamata Sanatarai — Programming assembler at the age of 10.">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F05138"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#4EAA25"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 55) rotate(90) scale(140 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 185) rotate(90) scale(120 200)">
+      <stop offset="0%" stop-color="#F05138" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F05138" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bgGrad)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#glow1)"/>
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#glow2)"/>
+
+  <!-- Top Accent Line -->
+  <rect x="1" y="1" width="898" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <!-- Window Controls & Terminal Prompt -->
+  <circle cx="28" cy="28" r="5.5" fill="#FF5F56"/>
+  <circle cx="48" cy="28" r="5.5" fill="#FFBD2E"/>
+  <circle cx="68" cy="28" r="5.5" fill="#27C93F"/>
+  <text x="90" y="32" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    unamatasanatarai — zsh — 140+ repositories
+  </text>
+
+  <!-- Main Title -->
+  <text x="32" y="92" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+    Unamata Sanatarai
+  </text>
+
+  <!-- Signature Bio -->
+  <text x="34" y="126" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600">
+    $ echo "Programming assembler at the age of 10."
+  </text>
+
+  <!-- Subtitle -->
+  <text x="34" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
+    Native macOS Swift apps · Pure Bash without forks · Retro tributes · Zero-dependency craft
+  </text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(34, 174)">
+    <rect x="0" y="0" width="76" height="24" rx="6" fill="#161B22" stroke="#F05138" stroke-opacity="0.6"/>
+    <text x="38" y="16" text-anchor="middle" fill="#FDA4AF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Swift</text>
+
+    <rect x="86" y="0" width="76" height="24" rx="6" fill="#161B22" stroke="#4EAA25" stroke-opacity="0.6"/>
+    <text x="124" y="16" text-anchor="middle" fill="#86EFAC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Bash</text>
+
+    <rect x="172" y="0" width="60" height="24" rx="6" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <text x="202" y="16" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">C</text>
+
+    <rect x="242" y="0" width="76" height="24" rx="6" fill="#161B22" stroke="#3776AB" stroke-opacity="0.7"/>
+    <text x="280" y="16" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Python</text>
+
+    <rect x="328" y="0" width="68" height="24" rx="6" fill="#161B22" stroke="#777BB4" stroke-opacity="0.7"/>
+    <text x="362" y="16" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">PHP</text>
+
+    <rect x="406" y="0" width="76" height="24" rx="6" fill="#161B22" stroke="#7F52FF" stroke-opacity="0.6"/>
+    <text x="444" y="16" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Kotlin</text>
+
+    <rect x="492" y="0" width="68" height="24" rx="6" fill="#161B22" stroke="#000080" stroke-opacity="0.9"/>
+    <text x="526" y="16" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Lua</text>
+  </g>
+</svg>

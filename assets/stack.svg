@@ -1,0 +1,108 @@
+<svg width="920" height="258" viewBox="0 0 920 258" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Language distribution across 141 original repositories">
+  <rect x="1" y="1" width="918" height="256" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">
+    Language Distribution — 141 Original Repositories
+  </text>
+  <text x="892" y="34" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
+    2014 → 2026
+  </text>
+
+  <!-- Stacked Proportion Bar (total width 864) -->
+  <g transform="translate(28, 50)">
+    <rect x="0" y="0" width="864" height="12" rx="6" fill="#161B22"/>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="864" height="12" rx="6"/>
+    </clipPath>
+    <g clip-path="url(#barClip)">
+      <!-- Shell/Bash: 32/141 = 196px -->
+      <rect x="0" y="0" width="196" height="12" fill="#4EAA25"/>
+      <!-- Web (HTML/JS/CSS/TS): 32/141 = 196px -->
+      <rect x="196" y="0" width="196" height="12" fill="#F59E0B"/>
+      <!-- PHP: 25/141 = 153px -->
+      <rect x="392" y="0" width="153" height="12" fill="#777BB4"/>
+      <!-- Swift: 24/141 = 147px -->
+      <rect x="545" y="0" width="147" height="12" fill="#F05138"/>
+      <!-- Python: 8/141 = 49px -->
+      <rect x="692" y="0" width="49" height="12" fill="#3572A5"/>
+      <!-- C: 7/141 = 43px -->
+      <rect x="741" y="0" width="43" height="12" fill="#38BDF8"/>
+      <!-- Other: 13/141 = 80px -->
+      <rect x="784" y="0" width="80" height="12" fill="#64748B"/>
+    </g>
+  </g>
+
+  <!-- Individual Ranked Rows -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    <!-- Row 1: Shell / Bash -->
+    <g transform="translate(28, 86)">
+      <circle cx="6" cy="5" r="5" fill="#4EAA25"/>
+      <text x="20" y="9" fill="#E6EDF3" font-weight="600">Shell / Bash</text>
+      <text x="150" y="9" fill="#8B949E" font-size="12">Pure-bash algorithms, CLI toolkits, automation</text>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#161B22"/>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#4EAA25"/>
+      <text x="864" y="9" text-anchor="end" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">32 · 22.7%</text>
+    </g>
+
+    <!-- Row 2: Web (HTML / JS / CSS / TS) -->
+    <g transform="translate(28, 111)">
+      <circle cx="6" cy="5" r="5" fill="#F59E0B"/>
+      <text x="20" y="9" fill="#E6EDF3" font-weight="600">Web (HTML/JS)</text>
+      <text x="150" y="9" fill="#8B949E" font-size="12">Interactive labs, games, fuzzy search, PWAs</text>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#161B22"/>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#F59E0B"/>
+      <text x="864" y="9" text-anchor="end" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">32 · 22.7%</text>
+    </g>
+
+    <!-- Row 3: PHP / Laravel -->
+    <g transform="translate(28, 136)">
+      <circle cx="6" cy="5" r="5" fill="#777BB4"/>
+      <text x="20" y="9" fill="#E6EDF3" font-weight="600">PHP / Laravel</text>
+      <text x="150" y="9" fill="#8B949E" font-size="12">Frameworks, routers, parsers, web platforms</text>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#161B22"/>
+      <rect x="520" y="0" width="203" height="9" rx="4.5" fill="#777BB4"/>
+      <text x="864" y="9" text-anchor="end" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">25 · 17.7%</text>
+    </g>
+
+    <!-- Row 4: Swift / AppKit -->
+    <g transform="translate(28, 161)">
+      <circle cx="6" cy="5" r="5" fill="#F05138"/>
+      <text x="20" y="9" fill="#E6EDF3" font-weight="600">Swift / AppKit</text>
+      <text x="150" y="9" fill="#8B949E" font-size="12">Native macOS menu bar &amp; desktop utilities</text>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#161B22"/>
+      <rect x="520" y="0" width="195" height="9" rx="4.5" fill="#F05138"/>
+      <text x="864" y="9" text-anchor="end" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">24 · 17.0%</text>
+    </g>
+
+    <!-- Row 5: Python -->
+    <g transform="translate(28, 186)">
+      <circle cx="6" cy="5" r="5" fill="#3572A5"/>
+      <text x="20" y="9" fill="#E6EDF3" font-weight="600">Python</text>
+      <text x="150" y="9" fill="#8B949E" font-size="12">Backends, CLI tools, automation, Euler</text>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#161B22"/>
+      <rect x="520" y="0" width="65" height="9" rx="4.5" fill="#3572A5"/>
+      <text x="864" y="9" text-anchor="end" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">8 · 5.7%</text>
+    </g>
+
+    <!-- Row 6: C -->
+    <g transform="translate(28, 211)">
+      <circle cx="6" cy="5" r="5" fill="#38BDF8"/>
+      <text x="20" y="9" fill="#E6EDF3" font-weight="600">C</text>
+      <text x="150" y="9" fill="#8B949E" font-size="12">Retro scene engine, macOS input &amp; sensors</text>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#161B22"/>
+      <rect x="520" y="0" width="57" height="9" rx="4.5" fill="#38BDF8"/>
+      <text x="864" y="9" text-anchor="end" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">7 · 5.0%</text>
+    </g>
+
+    <!-- Row 7: Others -->
+    <g transform="translate(28, 236)">
+      <circle cx="6" cy="5" r="5" fill="#64748B"/>
+      <text x="20" y="9" fill="#E6EDF3" font-weight="600">Other</text>
+      <text x="150" y="9" fill="#8B949E" font-size="12">Kotlin, Lua, C#, Vim Script, Makefile, Docs</text>
+      <rect x="520" y="0" width="260" height="9" rx="4.5" fill="#161B22"/>
+      <rect x="520" y="0" width="106" height="9" rx="4.5" fill="#64748B"/>
+      <text x="864" y="9" text-anchor="end" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">13 · 9.2%</text>
+    </g>
+  </g>
+</svg>
